@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The 2048 game in the browser with a shared high-score table">
+  <title>2048 with a high-score table</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="game">
+      <header class="top">
+        <h1>2048</h1>
+        <div class="box">Score <b id="score">0</b></div>
+        <button id="new" type="button">New game</button>
+      </header>
+      <div id="board" class="board"></div>
+      <p id="msg" class="msg">Arrow keys or a swipe move the tiles. Equal numbers add up — reach 2048!</p>
+      <form id="save" class="save" hidden>
+        <p id="over">Game over</p>
+        <input id="name" maxlength="20" placeholder="Your name" autocomplete="nickname" required>
+        <button type="submit">Save score</button>
+      </form>
+    </section>
+    <aside class="records">
+      <h2>High-score table</h2>
+      <p class="small">Each player's best result, top ten places.</p>
+      <ol id="top"></ol>
+      <p id="status" class="status"></p>
+    </aside>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
